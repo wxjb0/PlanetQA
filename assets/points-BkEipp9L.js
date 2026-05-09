@@ -1,0 +1,1 @@
+import{t as e}from"./api-CYJwPf9v.js";function t(){return e.get(`/points/leaderboard`)}function n(){return e.get(`/points/records`)}export{n,t};

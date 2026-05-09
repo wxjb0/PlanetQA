@@ -1,0 +1,1 @@
+import{t as e}from"./api-CYJwPf9v.js";function t(t){return e.get(`/questions`,{params:t})}function n(t){return e.get(`/questions/${t}`)}function r(t){return e.post(`/questions`,t)}function i(t,n){return e.put(`/questions/${t}`,n)}function a(t){return e.delete(`/questions/${t}`)}export{i as a,t as i,a as n,n as r,r as t};

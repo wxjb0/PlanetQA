@@ -1,0 +1,1 @@
+import{t as e}from"./api-CYJwPf9v.js";function t(){return e.get(`/tags`)}function n(t){return e.post(`/tags`,t)}function r(t,n){return e.put(`/tags/${t}`,n)}function i(t){return e.delete(`/tags/${t}`)}export{r as i,i as n,t as r,n as t};

@@ -1,0 +1,1 @@
+import{a as e}from"./api-CYJwPf9v.js";import{r as t}from"./tag-Cvemogv0.js";var n=e(e=>({tags:[],loading:!1,fetchTags:async()=>{e({loading:!0});try{e({tags:(await t()).data.data,loading:!1})}catch{e({loading:!1})}}}));export{n as t};
