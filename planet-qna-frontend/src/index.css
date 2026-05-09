@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00F0FF;
+  --color-primary-light: #33F5FF;
+  --color-primary-dark: #00C4D4;
+
+  --color-neon-pink: #FF00E5;
+  --color-neon-yellow: #FFD600;
+
+  --color-bg: #0A0A0F;
+  --color-card: #12121A;
+
+  --color-text-title: #FFFFFF;
+  --color-text-body: #E2E8F0;
+  --color-text-secondary: #94A3B8;
+  --color-text-placeholder: #475569;
+
+  --color-success: #00FF88;
+  --color-warning: #FFD600;
+  --color-danger: #FF3366;
+
+  --color-border: #1E293B;
+  --color-divider: #161622;
+
+  --radius-card: 6px;
+  --radius-button: 4px;
+  --radius-input: 4px;
+  --radius-tag: 4px;
+  --radius-full: 9999px;
+
+  --shadow-card: 0 0 20px rgba(0, 240, 255, 0.08);
+  --shadow-card-hover: 0 0 30px rgba(0, 240, 255, 0.15);
+  --shadow-nav: 0 1px 0 rgba(0, 240, 255, 0.3);
+  --shadow-neon: 0 0 15px rgba(0, 240, 255, 0.4);
+  --shadow-neon-strong: 0 0 30px rgba(0, 240, 255, 0.6);
+
+  --font-display: 'Orbitron', 'Inter', sans-serif;
+  --font-sans: 'Inter', 'JetBrains Mono', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+  line-height: 1.5;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00F0FF;
+}
+
+::selection {
+  background-color: rgba(0, 240, 255, 0.25);
+  color: #FFFFFF;
+}
+
+/* Neon glow utilities */
+.neon-glow {
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.1), inset 0 1px 0 0 rgba(0, 240, 255, 0.15);
+  border: 1px solid rgba(0, 240, 255, 0.15);
+}
+
+.neon-glow:hover {
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.2), inset 0 1px 0 0 rgba(0, 240, 255, 0.25);
+  border-color: rgba(0, 240, 255, 0.3);
+}
+
+.neon-text {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+.neon-border {
+  border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+/* Diagonal clip for cyberpunk accent */
+.clip-diagonal {
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+/* Scanline overlay */
+.scanline::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 240, 255, 0.02) 2px,
+    rgba(0, 240, 255, 0.02) 4px
+  );
+  pointer-events: none;
+}
+
